@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PARA TI CHAMMY </title>
+  <style>
+    :root {
+      --bg: #0f1220;
+      --card: #171a2e;
+      --accent: #ff8fb1;
+      --text: #f4f6ff;
+      --muted: #c7c9ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu;
+      background: radial-gradient(1200px 600px at 20% -10%, #1f2450, transparent), var(--bg);
+      color: var(--text);
+    }
+    .wrap { max-width: 420px; margin: 0 auto; padding: 20px; }
+    .card {
+      background: linear-gradient(180deg, #1a1f44, var(--card));
+      border-radius: 20px; padding: 18px; box-shadow: 0 20px 40px rgba(0,0,0,.35);
+    }
+    h1 { font-size: 1.4rem; margin: 6px 0 10px; text-align: center; }
+    .subtitle { text-align: center; color: var(--muted); font-size: .9rem; }
+    .hero {
+      position: relative; overflow: hidden; border-radius: 16px; margin: 14px 0;
+    }
+    .hero img { width: 100%; display: block; }
+    .pill {
+      position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+      background: rgba(0,0,0,.45); backdrop-filter: blur(6px);
+      padding: 6px 12px; border-radius: 999px; font-size: .8rem;
+    }
+    .section { margin-top: 16px; }
+    .placeholder {
+      border: 2px dashed rgba(255,143,177,.6); border-radius: 14px; padding: 14px;
+      color: #ffd3e1; background: rgba(255,143,177,.08);
+    }
+    .gallery {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px;
+    }
+    .gallery img { width: 100%; border-radius: 14px; }
+    .actions { display: flex; gap: 10px; margin-top: 16px; }
+    button {
+      flex: 1; border: 0; border-radius: 14px; padding: 12px 14px; cursor: pointer;
+      background: linear-gradient(135deg, var(--accent), #ffb3c7); color: #2a0b16;
+      font-weight: 600;
+    }
+    .ghost {
+      background: transparent; color: var(--muted); border: 1px solid rgba(199,201,255,.4);
+    }
+    footer { text-align: center; margin-top: 14px; color: var(--muted); font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Para Luna ✨</h1>
+      <div class="subtitle">Una carta hecha con cariño</div>
+
+      <div class="hero">
+        <!-- FOTO PRINCIPAL -->
+        
+        <div class="pill">Hecho con el corazón</div>
+      </div>
+
+      <div class="section">
+        <div class="placeholder">
+          <strong>Aquí puedes leer mi texto </strong>
+          <p>
+            Luna,
+escribo esto con calma y con respeto, porque lo que siento por ti es real y no quiero seguir hablándolo a medias.
+Hemos compartido momentos que para mí sí significaron algo y yo se que pra ti tambien , momentos que no sentí vacíos ni casuales. Por eso necesito ser honesto contigo: como ya te dije yo quiero algo bien contigo, algo claro, sin confusiones y sin juegos.
+Entiendo que tengas cosas en qué pensar sobre roman y daniel y que no solo sea un tema amoroso, pero también creo que cuando alguien importa, merece claridad. No te escribo para presionarte, sino porque necesito saber qué es lo que tú quieres realmente, para saber desde dónde seguir y cómo cuidar también lo que siento.
+Sea cual sea tu decisión, prefiero la verdad. 
+
+          </p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2 style="font-size:1.05rem; margin:0 0 8px;">LUNITA </h2>
+        <div class="gallery">
+          <!-- FOTOS SECUNDARIAS -->
+          <img src="Screenshot 2026-01-06 181239.png" alt="Foto" />
+          <img src="letra s.jpeg" alt="Foto" />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button onclick="alert('Gracias por leer por que estoy pensando en ti  💗')">💗</button>
+        <button class="ghost" onclick="alert('AUNQUE NO SEAS POR EL MOMENTO NADA MIO YO SOY FIEL A TI DESDE QUE NOS CONOCIMOS 🌙')">🌙</button>
+      </div>
+
+      <footer>
+        Hecho por mí, pensando en ti.
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
